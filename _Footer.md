@@ -1,0 +1,1 @@
+© 2025 MietMiez, All rights reserved
