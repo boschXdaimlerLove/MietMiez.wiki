@@ -4,7 +4,7 @@
 
 ## Account
 
-- Register
+- [Register](https://github.com/boschXdaimlerLove/MietMiez/wiki/register)
 - Login
 - Logout
 
