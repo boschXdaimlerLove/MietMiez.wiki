@@ -22,5 +22,4 @@
 
 ## Installation
 
-- Download
-- Run
+- [Getting started](https://github.com/boschXdaimlerLove/MietMiez/wiki/Getting-started)
