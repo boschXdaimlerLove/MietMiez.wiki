@@ -5,7 +5,7 @@
 ## Account
 
 - [Register](https://github.com/boschXdaimlerLove/MietMiez/wiki/register)
-- Login
+- [Login](https://github.com/boschXdaimlerLove/MietMiez/wiki/login)
 - Logout
 
 ## Advertisements
