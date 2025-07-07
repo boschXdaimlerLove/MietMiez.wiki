@@ -16,6 +16,6 @@ Navigate in the directory and start the containers
 docker compose up -d --build
 ```
 
-In case you only want to try the app locally, find the api on [http://localhost:8080](http://localhost:8080) and the website on TODO 
+In case you only want to try the app locally, find the api on [http://localhost:8080](http://localhost:8080) and the website on port 3000.
 
 Use a reverse proxy like traefik to secure the services with tls (traefik labels are provided in the `docker-compose.yml`)
