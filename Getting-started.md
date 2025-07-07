@@ -1,5 +1,11 @@
 We currently don't support a bare-metal installation. It is possible but we don't have the time to help with that since it would be way easier to just use the docker images :)
 
+## Requirements
+
+Download Docker for your operating system to install Mietmiez. The systems was successfully tested on Windows 11 and macOS 15.5.
+
+## Project download
+
 Clone the repository
 
 ```bash
@@ -7,11 +13,13 @@ git clone https://github.com/boschXdaimlerLove/MietMiez mietmiez
 ```
 
 Change the config file `backend-config.yml` with an editor of your choice; Beware: environment variables overwrite the values obtained from the config file (for an accurate description of the config see backend/README.md)
+
 ```bash
 cd mietmiez && nano backend-config.yml
 ```
 
 Navigate in the directory and start the containers
+
 ```bash
 docker compose up -d --build
 ```
