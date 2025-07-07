@@ -6,7 +6,7 @@
 
 - [Register](https://github.com/boschXdaimlerLove/MietMiez/wiki/register)
 - [Login](https://github.com/boschXdaimlerLove/MietMiez/wiki/login)
-- Logout
+- [Logout](https://github.com/boschXdaimlerLove/MietMiez/wiki/logout)
 
 ## Advertisements
 
