@@ -2,9 +2,9 @@ The project was split into four groups:
 
 **Frontend:**
 
-* Julian Schumacher (logic and internal communication)
-* Felix Hennerichen (see UX and Design)
-* Nils Schäffner (see UX and Design)
+* Julian Schumacher _(logic and internal communication)_
+* Felix Hennerichen _(see UX and Design)_
+* Nils Schäffner _(see UX and Design)_
 
 **UX and Design:**
 
