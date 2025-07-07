@@ -19,8 +19,6 @@
 
 - search
 
-# Self-host
-
 ## Installation
 
 - [Getting started](https://github.com/boschXdaimlerLove/MietMiez/wiki/Getting-started)
