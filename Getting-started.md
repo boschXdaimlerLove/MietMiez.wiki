@@ -2,7 +2,7 @@ We currently don't support a bare-metal installation. It is possible but we don'
 
 ## Requirements
 
-Download Docker for your operating system to install Mietmiez. The systems was successfully tested on Windows 11 and macOS 15.5.
+[Download Docker](https://www.docker.com/products/docker-desktop/) for your operating system to install Mietmiez. The systems was successfully tested on Windows 11 and macOS 15.5.
 
 ## Project download
 
