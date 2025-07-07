@@ -10,7 +10,7 @@
 
 ## Advertisements
 
-- Create Advertisement
+- [Create Advertisement](https://github.com/boschXdaimlerLove/MietMiez/wiki/Create-Advertisement)
 - Edit Advertisement
 - Delete Advertisement
 
