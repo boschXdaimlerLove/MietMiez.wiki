@@ -2,7 +2,7 @@ We currently don't support a bare-metal installation. It is possible but we don'
 
 ## Requirements
 
-Download [Docker](https://www.docker.com/products/docker-desktop/) or [Podman](https://podman.io/docs/installation)  for your operating system to install MietMiez. The deployment was successfully tested on Windows 11, macOS 15.5 and Debian 12 & 13. For an deployment we recommend Debian 12.
+Download [Docker](https://www.docker.com/products/docker-desktop/) or [Podman](https://podman.io/docs/installation) with [podman-compose](https://github.com/containers/podman-compose) for your operating system to install MietMiez. The deployment was successfully tested on Windows 11, macOS 15.5 and Debian 12 & 13. For an deployment we recommend Debian 12.
 
 ## Project download
 
@@ -35,6 +35,10 @@ Navigate in the directory and start the containers
 
 ```bash
 cd mietmiez && docker compose up -d --build
+```
+or (depending on your software choices)
+```bash
+cd mietmiez && podman-compose up -d --build
 ```
 
 In case you only want to try the app locally, find the api on [http://localhost:8080](http://localhost:8080) and the website on [http://localhost:3000](http://localhost:3000).
