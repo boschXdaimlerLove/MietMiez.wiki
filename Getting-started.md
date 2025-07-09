@@ -2,7 +2,7 @@ We currently don't support a bare-metal installation. It is possible but we don'
 
 ## Requirements
 
-[Download Docker](https://www.docker.com/products/docker-desktop/) for your operating system to install Mietmiez. The systems was successfully tested on Windows 11 and macOS 15.5.
+Download [Docker](https://www.docker.com/products/docker-desktop/) or [Podman](https://podman.io/docs/installation)  for your operating system to install MietMiez. The deployment was successfully tested on Windows 11, macOS 15.5 and Debian 12 & 13. For an deployment we recommend Debian 12.
 
 ## Project download
 
@@ -12,18 +12,28 @@ Clone the repository
 git clone https://github.com/boschXdaimlerLove/MietMiez mietmiez
 ```
 
-Change the config file `backend-config.yml` with an editor of your choice; Beware: environment variables overwrite the values obtained from the config file (for an accurate description of the config see backend/README.md)
+## Config 
+You must change the credentials in these files:
+- `.minio.env`
+- `.postgres.env`
 
-```bash
-cd mietmiez && nano backend-config.yml
-```
+
+### Account Activation via Email
+If you want account activation via email, change the SMTP credentials (for emails) in `.backend.env` and change the line
+`BACKEND_ENFORCE_EMAIL_ACTIVATION=false` to `BACKEND_ENFORCE_EMAIL_ACTIVATION=true`
+
+you **MUST** also change `BACKEND_PRODUCTION=false` to `BACKEND_PRODUCTION=true` otherwise the activation token for a user will only be printed to the console and no email will be sent!
+
+
+## Startup
 
 Navigate in the directory and start the containers
 
 ```bash
-docker compose up -d --build
+cd mietmiez && docker compose up -d --build
 ```
 
-In case you only want to try the app locally, find the api on [http://localhost:8080](http://localhost:8080) and the website on port 3000.
+In case you only want to try the app locally, find the api on [http://localhost:8080](http://localhost:8080) and the website on [http://localhost:3000](http://localhost:3000).
 
-Use a reverse proxy like traefik to secure the services with tls (traefik labels are provided in the `docker-compose.yml`)
+Use a reverse proxy like [traefik](https://traefik.io/) to secure the services with tls (traefik labels are provided in the `docker-compose.yml`)
+Additional changes in some files will be neccessary to deploy MietMiez to another domain (for example `configs/static/email_*.html`) 
