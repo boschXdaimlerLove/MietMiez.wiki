@@ -18,4 +18,4 @@
 
 ## Installation
 
-- [Getting started](https://github.com/boschXdaimlerLove/MietMiez/wiki/Getting-started)
+- [Installation with Docker](https://github.com/boschXdaimlerLove/MietMiez/wiki/Getting-started)
