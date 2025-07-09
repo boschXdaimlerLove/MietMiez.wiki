@@ -14,10 +14,7 @@
 - [Create Advertisement](https://github.com/boschXdaimlerLove/MietMiez/wiki/Create-Advertisement)
 - Edit Advertisement
 - Delete Advertisement
-
-## Search
-
-- search
+- [Search](https://github.com/boschXdaimlerLove/MietMiez/wiki/Search)
 
 ## Installation
 
