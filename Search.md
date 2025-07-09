@@ -1,0 +1,2 @@
+The home page contains the most current pets. However, if you search a pet in your area, you can filter all pets.
+Navigate to "All categories", select a category and filter the area/zip-code in the number field.
