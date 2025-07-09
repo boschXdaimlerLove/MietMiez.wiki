@@ -23,7 +23,7 @@ The project was split into four groups:
 * Gregor Gottschewski _(API specification)_
 
 The project was initialized on 28th May 2025. Since 11th June, daily commits where created on both backend and frontend.
-Weekly hours since 11th June ca. 3 hours per developer.
+Weekly hours since 11th June ca. 9.5 hours per developer.
 
 ## Our project structure
 
