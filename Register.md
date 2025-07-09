@@ -13,4 +13,4 @@ Enter the following information:
 
 These information are needed to group advertisements and provide a location for your advertisements.
 
-After clicking "register", your account is created and you can login. You will also be redirected to the [login page](https://mietmiez.de/login). If this is not working, you can head over to the [login page](https://mietmiez.de/login) manually.
+After clicking "register", your account is created and you may have to activate it by clicking the link in your email inbox, after that you can login. You will also be redirected to the [login page](https://mietmiez.de/login). If this is not working, you can head over to the [login page](https://mietmiez.de/login) manually.
