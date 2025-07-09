@@ -13,6 +13,8 @@ git clone https://github.com/boschXdaimlerLove/MietMiez mietmiez
 ```
 
 ## Config 
+All config files are located in `mietmiez/configs/`
+
 You must change the credentials in these files:
 - `.minio.env`
 - `.postgres.env`
