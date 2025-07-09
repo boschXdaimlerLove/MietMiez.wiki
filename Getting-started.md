@@ -15,9 +15,11 @@ git clone https://github.com/boschXdaimlerLove/MietMiez mietmiez
 ## Config 
 All config files are located in `mietmiez/configs/`; because the config files start with `.` they are hidden by your file explorer by default. If the configs folder appears almost empty, change your settings accordingly
 
-You must change the credentials in these files:
+You must change the default credentials in these files:
 - `.minio.env`
 - `.postgres.env`
+
+(you can use openssl to generate new credentials `openssl rand -base64 32`)
 
 
 ### Account Activation via Email
