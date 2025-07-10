@@ -44,4 +44,9 @@ podman-compose up -d --build
 In case you only want to try the app locally, find the api on [http://localhost:8080](http://localhost:8080) and the website on [http://localhost:3000](http://localhost:3000).
 
 Use a reverse proxy like [traefik](https://traefik.io/) to secure the services with tls (traefik labels are provided in the `docker-compose.yml`)
-Additional changes in some files will be neccessary to deploy MietMiez to another domain (for example `configs/static/email_*.html`) 
+Additional changes in some files will be necessary to deploy MietMiez to another domain (for example `configs/static/email_*.html`) 
+
+
+## About
+We choose docker as our means for deployment since we think it enhances security by virtualizing services and isolating each part of the application. Therefore we drew up a network plan to show you how user traffic is being handled. Each line color visualizes a new network, so to speak the frontend server can only communicate with the backend (api) and the user, while the user has no way of directly accessing the api. The api can then send and receive traffic from postgres and minio (which can't talk with each other!).
+![docker networks](https://github.com/user-attachments/assets/65623696-10f7-4abc-9de5-c3f5fc4ff91d)
