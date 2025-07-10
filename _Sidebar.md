@@ -8,6 +8,7 @@
 - [Register](https://github.com/boschXdaimlerLove/MietMiez/wiki/register)
 - [Login](https://github.com/boschXdaimlerLove/MietMiez/wiki/login)
 - [Logout](https://github.com/boschXdaimlerLove/MietMiez/wiki/logout)
+- [Delete My Account](https://github.com/boschXdaimlerLove/MietMiez/wiki/Deleting-User-Account)
 
 ## Advertisements
 
