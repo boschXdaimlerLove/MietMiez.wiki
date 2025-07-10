@@ -13,7 +13,7 @@
 ## Advertisements
 
 - [Create Advertisement](https://github.com/boschXdaimlerLove/MietMiez/wiki/Create-Advertisement)
-- Edit Advertisement
+- [Edit Advertisement](https://github.com/boschXdaimlerLove/MietMiez/wiki/Edit-advertisement)
 - Delete Advertisement
 - [Search](https://github.com/boschXdaimlerLove/MietMiez/wiki/Search)
 
