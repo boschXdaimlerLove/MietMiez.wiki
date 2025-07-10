@@ -20,3 +20,4 @@
 ## Installation
 
 - [Installation with Docker](https://github.com/boschXdaimlerLove/MietMiez/wiki/Getting-started)
+- [Bruno API Testing](https://github.com/boschXdaimlerLove/MietMiez/wiki/Bruno-API-Testing)
